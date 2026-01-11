@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quizzify</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="container">
+<h1>🎯 Quizzify</h1>
+
+<select id="category" class="btn">
+<option value="general">General</option>
+<option value="science">Science</option>
+<option value="tech">Technology</option>
+</select>
+
+<select id="difficulty" class="btn">
+<option value="easy">Easy</option>
+<option value="medium">Medium</option>
+<option value="hard">Hard</option>
+</select>
+
+<button class="btn" id="startBtn">Start Quiz</button>
+<button id="themeToggle" class="btn outline">🌙 Dark Mode</button>
+<a href="highscores.html" class="btn outline">High Scores</a>
+</div>
+
+<script>
+const startBtn = document.getElementById("startBtn");
+const categorySelect = document.getElementById("category");
+const difficultySelect = document.getElementById("difficulty");
+
+startBtn.addEventListener("click", () => {
+  localStorage.setItem("category", categorySelect.value);
+  localStorage.setItem("difficulty", difficultySelect.value);
+  window.location.href = "game.html";
+});
+
+// Dark mode
+const toggle = document.getElementById("themeToggle");
+toggle.onclick = () => {
+  document.body.classList.toggle("dark");
+  localStorage.setItem(
+    "theme",
+    document.body.classList.contains("dark") ? "dark" : "light"
+  );
+};
+
+if (localStorage.getItem("theme") === "dark") {
+  document.body.classList.add("dark");
+}
+</script>
+
+</body>
+</html>

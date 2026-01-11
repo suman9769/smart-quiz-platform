@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz Analytics</title>
+  <link rel="stylesheet" href="analytics.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <h1>📊 Quiz Analytics</h1>
+
+    <div class="stats">
+      <p><strong>Category:</strong> <span id="category"></span></p>
+      <p><strong>Difficulty:</strong> <span id="difficulty"></span></p>
+      <p><strong>Language:</strong> <span id="language"></span></p>
+      <p><strong>Date:</strong> <span id="date"></span></p>
+      <p><strong>Score:</strong> <span id="score"></span></p>
+      <p><strong>Accuracy:</strong> <span id="accuracy"></span></p>
+    </div>
+
+    <canvas id="scoreChart"></canvas>
+
+    <a href="index.html" class="btn">Home</a>
+  </div>
+
+  <script src="analytics.js"></script>
+</body>
+</html>

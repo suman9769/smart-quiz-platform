@@ -1,0 +1,88 @@
+body {
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-container {
+  background: white;
+  width: 100%;
+  max-width: 720px;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  margin-top: 10%;
+  
+  
+ 
+
+}
+
+/* HUD */
+.hud {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.progressBar {
+  width: 160px;
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+#progressBarFull {
+  height: 100%;
+  width: 0%;
+  background: #4f46e5;
+}
+
+/* Question */
+#question {
+  margin: 24px 0;
+  font-size: 1.3rem;
+}
+
+/* Choices */
+.choice-text {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: #f8fafc;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.choice-text:hover {
+  background: #eef2ff;
+  transform: translateY(-1px);
+}
+
+.correct {
+  background: #dcfce7 !important;
+  border-color: #22c55e;
+}
+
+.incorrect {
+  background: #fee2e2 !important;
+  border-color: #ef4444;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .game-container {
+    padding: 20px;
+  }
+  #question {
+    font-size: 1.1rem;
+  }
+}
